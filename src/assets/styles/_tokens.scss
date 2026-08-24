@@ -1,0 +1,68 @@
+// ============================================================
+// MD ASIF — DESIGN TOKENS
+// A light "product studio" surface bookended by a dark canvas
+// hero + CTA, echoing an actual design-tool workspace.
+// ============================================================
+
+:root {
+  // ---- Base surfaces ----------------------------------------
+  --color-paper: #faf9fc;       // primary light background (not pure white)
+  --color-paper-alt: #f1eff8;   // secondary light section tint
+  --color-surface: #ffffff;     // card surface
+  --color-ink: #0f0e17;         // primary text on light
+  --color-ink-soft: #57536b;    // secondary text on light
+  --color-line: rgba(15, 14, 23, 0.09);
+
+  // ---- Canvas (dark) surfaces ---------------------------------
+  --color-canvas: #0a0912;      // hero / cta background
+  --color-canvas-alt: #131022;
+  --color-canvas-card: #17142a;
+  --color-paper-on-canvas: #f6f4fb;
+  --color-muted-on-canvas: #a49fc0;
+  --color-canvas-line: rgba(255, 255, 255, 0.09);
+
+  // ---- Gradient accent family ----------------------------------
+  --grad-violet: #7c3aed;
+  --grad-blue: #2f6bff;
+  --grad-pink: #e94fa1;
+  --grad-indigo: #4f3bd6;
+
+  --gradient-brand: linear-gradient(115deg, var(--grad-violet) 0%, var(--grad-blue) 52%, var(--grad-pink) 100%);
+  --gradient-brand-soft: linear-gradient(115deg, rgba(124, 58, 237, 0.14) 0%, rgba(47, 107, 255, 0.14) 52%, rgba(233, 79, 161, 0.14) 100%);
+  --gradient-text: linear-gradient(100deg, #8b5cf6 0%, #4f7dff 55%, #ec5aa8 100%);
+  --gradient-glow: radial-gradient(circle, rgba(124, 58, 237, 0.35) 0%, rgba(47, 107, 255, 0) 70%);
+
+  // ---- Type -----------------------------------------------------
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', monospace;
+
+  // ---- Radius / shadow -------------------------------------------
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 4px 24px rgba(20, 12, 48, 0.06);
+  --shadow-card: 0 12px 40px rgba(20, 12, 48, 0.09);
+  --shadow-lift: 0 24px 64px rgba(20, 12, 48, 0.16);
+  --shadow-glass: 0 8px 32px rgba(10, 9, 18, 0.35);
+
+  // ---- Layout ------------------------------------------------------
+  --container-w: 1240px;
+  --section-pad: clamp(72px, 10vw, 132px);
+  --nav-h: 84px;
+
+  // ---- Motion --------------------------------------------------------
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-fast: 0.22s;
+  --dur-med: 0.5s;
+  --dur-slow: 0.9s;
+}
+
+@media (max-width: 640px) {
+  :root {
+    --nav-h: 68px;
+  }
+}
